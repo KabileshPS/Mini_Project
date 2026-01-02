@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Home Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🏠 Smart Home Dashboard</h1>
+
+    <div class="top-controls">
+        <span id="smartStatus" class="badge off">Smart Mode OFF</span>
+        <button class="mode-btn" onclick="toggleMode()">🌙 Toggle Mode</button>
+    </div>
+</header>
+
+<section class="stats">
+    <div class="stat-card">
+        🌡 <span id="temp">28°C</span>
+        <p>Temperature</p>
+    </div>
+    <div class="stat-card">
+        ⚡ <span id="power">0 W</span>
+        <p>Power Usage</p>
+    </div>
+</section>
+
+<section class="dashboard">
+    <div class="device">
+        <h3>💡 Light</h3>
+        <p id="light" class="off">OFF</p>
+        <button onclick="toggle('light',10)">Toggle</button>
+    </div>
+
+    <div class="device">
+        <h3>🌀 Fan</h3>
+        <p id="fan" class="off">OFF</p>
+        <button onclick="toggle('fan',60)">Toggle</button>
+    </div>
+
+    <div class="device">
+        <h3>❄ AC</h3>
+        <p id="ac" class="off">OFF</p>
+        <button onclick="toggleAC()">Toggle</button>
+    </div>
+</section>
+
+<section class="smart">
+    <button class="smart-btn" onclick="smartMode()">⚙ Smart Mode</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
